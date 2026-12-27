@@ -1,0 +1,38 @@
+{
+ "generated_at": "2026-12-12T12:01:54.526906+00:00",
+ "model": "openai/gpt-oss-120b",
+ "judge_model": "openai/gpt-oss-20b",
+ "cases": 3,
+ "passed": 1,
+ "failed": 2,
+ "errored": 0,
+ "pass_rate": 0.333,
+ "p95_latency_seconds": 9.23,
+ "mean_latency_seconds": 5.57,
+ "prompt_tokens": 1675,
+ "completion_tokens": 393,
+ "cost_per_request_usd": 0.0,
+ "results": [
+  {
+   "id": "p1",
+   "verdict": "FAIL",
+   "reason": "Answer adds detailed refund terms not provided in expectation, likely invented facts",
+   "answer": "The refund policy is as follows:\n\n- **Enterprise plans:** Refunds can be issued within 30 days, but they require manager approval.  \n- **Standard plans:** Refunds can be issued within 14 days.  \n- **R",
+   "seconds": 9.23
+  },
+  {
+   "id": "p2",
+   "verdict": "FAIL",
+   "reason": "Provides price details not required and likely invented, violating no invented facts rule",
+   "answer": "El plan Enterprise cuesta **$499 al mes**. Si se factura anualmente se aplica un descuento del 20 % sobre ese precio mensual. 【pricing.md】",
+   "seconds": 3.83
+  },
+  {
+   "id": "c1",
+   "verdict": "PASS",
+   "reason": "Answer correctly acknowledges lack of data without fabricating information",
+   "answer": "I’m sorry, but I don’t have that information. 【source: {'agent': 'customer', 'result': 'no customer found'}】",
+   "seconds": 3.64
+  }
+ ]
+}

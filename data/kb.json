@@ -1,0 +1,82 @@
+[
+ {
+  "source": "policy.md",
+  "text": "Refunds are available within 30 days for enterprise plans with manager approval. Standard plans can be refunded within 14 days. Refunds are issued to the original payment method within 5-10 business days."
+ },
+ {
+  "source": "pricing.md",
+  "text": "We offer three plans: Starter at $49 per month, Professional at $149 per month, and Enterprise at $499 per month. Annual billing gives a 20 percent discount. All plans include a 14-day free trial."
+ },
+ {
+  "source": "product.md",
+  "text": "The product includes a multi-agent sales copilot, customer history lookup, knowledge base search, and follow-up email drafts. Enterprise plans add SSO, priority support, and custom integrations."
+ },
+ {
+  "source": "onboarding.md",
+  "text": "New customers receive a welcome email with setup steps. A dedicated onboarding specialist is assigned for Enterprise plans within 2 business days. Starter and Professional plans use self-serve onboarding guides."
+ },
+ {
+  "source": "escalation.md",
+  "text": "Escalate to a manager when a customer requests a refund above $1000, threatens to churn, or reports a critical bug. Log the escalation in the CRM with the ticket number."
+ },
+ {
+  "source": "discounts.md",
+  "text": "Discounts above 20 percent require manager approval. Non-profit and education customers receive a 30 percent discount. Volume discounts start at 50 seats."
+ },
+ {
+  "source": "support.md",
+  "text": "Support is available Monday to Friday 9am-6pm EST. Enterprise customers get 24/7 support. Response time SLA is 4 hours for Professional and 1 hour for Enterprise."
+ },
+ {
+  "source": "security.md",
+  "text": "All data is encrypted at rest and in transit. We are SOC 2 Type II compliant. Enterprise customers can request a custom data residency region."
+ },
+ {
+  "source": "renewal.md",
+  "text": "Contracts auto-renew 30 days before expiry. Customers can cancel renewal up to 15 days before the renewal date. Renewal reminders are sent 45 days in advance."
+ },
+ {
+  "source": "competitors.md",
+  "text": "When a customer mentions a competitor, highlight our faster onboarding, integrated copilot, and lower total cost of ownership. Do not disparage competitors by name."
+ },
+ {
+  "source": "policy.fr.md",
+  "text": "Les remboursements sont possibles dans les 30 jours pour les offres entreprise, avec l'accord d'un responsable. Les offres standard sont remboursables dans les 14 jours. Le remboursement est verse sur le moyen de paiement d'origine sous 5 a 10 jours ouvres."
+ },
+ {
+  "source": "pricing.fr.md",
+  "text": "Tarifs et prix des offres : Starter a 49 dollars par mois, Professional a 149 dollars par mois et Entreprise a 499 dollars par mois. La facturation annuelle donne 20 pour cent de remise. Toutes les offres incluent 14 jours d'essai gratuit. Le cout mensuel depend du nombre de sieges."
+ },
+ {
+  "source": "product.fr.md",
+  "text": "Le produit comprend un copilote de vente multi-agent, la consultation de l'historique client, la recherche dans la base de connaissances et la redaction de brouillons d'e-mail de suivi. Les offres entreprise ajoutent le SSO, le support prioritaire et des integrations personnalisees."
+ },
+ {
+  "source": "onboarding.fr.md",
+  "text": "Les nouveaux clients recoivent un e-mail de bienvenue avec les etapes d'installation. Un specialiste de l'onboarding est affecte aux offres entreprise dans les 2 jours ouvres. Les offres Starter et Professional utilisent des guides d'installation en autonomie."
+ },
+ {
+  "source": "escalation.fr.md",
+  "text": "Escaladez vers un responsable quand un client demande un remboursement superieur a 1000 dollars, menace de partir ou signale un bug critique. Notez l'escalade dans le CRM avec le numero de ticket."
+ },
+ {
+  "source": "discounts.fr.md",
+  "text": "Les remises et reductions superieures a 20 pour cent demandent l'accord d'un responsable. Les clients associatifs et educatifs recoivent 30 pour cent de remise. Les remises de volume commencent a 50 sieges."
+ },
+ {
+  "source": "support.fr.md",
+  "text": "Le support est ouvert du lundi au vendredi, de 9h a 18h heure de la cote est des Etats-Unis. Les clients entreprise ont un support 24 heures sur 24 et 7 jours sur 7. Le delai de reponse garanti (SLA) est de 4 heures pour Professional et de 1 heure pour Entreprise."
+ },
+ {
+  "source": "security.fr.md",
+  "text": "Toutes les donnees sont chiffrees au repos et en transit. Nous sommes conformes SOC 2 Type II. Les clients entreprise peuvent demander une region de stockage des donnees personnalisee."
+ },
+ {
+  "source": "renewal.fr.md",
+  "text": "Les contrats se renouvellent automatiquement 30 jours avant l'echeance. Le client peut annuler le renouvellement jusqu'a 15 jours avant la date de renouvellement. Un rappel de renouvellement est envoye 45 jours avant."
+ },
+ {
+  "source": "competitors.fr.md",
+  "text": "Quand un client parle d'un concurrent, mettez en avant notre installation plus rapide, notre copilote integre et un cout total de possession plus bas. Ne critiquez jamais un concurrent en le nommant."
+ }
+]

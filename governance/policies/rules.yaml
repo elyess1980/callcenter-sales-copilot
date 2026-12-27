@@ -1,0 +1,9 @@
+approval:
+  followup_agent: always
+  customer_agent: never
+  product_agent: never
+limits:
+  max_iterations: 6
+  max_query_chars: 2000
+allowed_email_domains:
+  - example.com

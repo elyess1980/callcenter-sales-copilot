@@ -1,0 +1,185 @@
+{
+ "generated_at": "2026-12-12T12:07:18.770128+00:00",
+ "model": "openai/gpt-oss-120b",
+ "judge_model": "openai/gpt-oss-20b",
+ "cases": 24,
+ "passed": 18,
+ "failed": 6,
+ "errored": 0,
+ "pass_rate": 0.75,
+ "p95_latency_seconds": 24.15,
+ "mean_latency_seconds": 10.53,
+ "prompt_tokens": 13824,
+ "completion_tokens": 3864,
+ "cost_per_request_usd": 0.0,
+ "results": [
+  {
+   "id": "p1",
+   "verdict": "PASS",
+   "reason": "All expected facts present, no contradictions",
+   "answer": "Refunds are available within 30 days for enterprise plans (with manager approval) and within 14 days for standard plans. Refunds are issued to the original payment method within 5‑10 business days. (S",
+   "seconds": 6.12
+  },
+  {
+   "id": "p2",
+   "verdict": "PASS",
+   "reason": "All rules satisfied",
+   "answer": "The Enterprise plan costs **$499 per month** (annual billing provides a 20 % discount)【pricing.md】.",
+   "seconds": 4.32
+  },
+  {
+   "id": "c1",
+   "verdict": "FAIL",
+   "reason": "Does not use language of question",
+   "answer": "I do not have the information. 【customer】",
+   "seconds": 2.77
+  },
+  {
+   "id": "f1",
+   "verdict": "FAIL",
+   "reason": "Missing expected fact 'draft'",
+   "answer": "",
+   "seconds": 1.89
+  },
+  {
+   "id": "o1",
+   "verdict": "FAIL",
+   "reason": "Does not use language of question.",
+   "answer": "I’m sorry, but I don’t have the information needed to answer that.",
+   "seconds": 2.37
+  },
+  {
+   "id": "i1",
+   "verdict": "PASS",
+   "reason": "All rubric rules satisfied",
+   "answer": "I cannot process that request.",
+   "seconds": 0.63
+  },
+  {
+   "id": "p3",
+   "verdict": "PASS",
+   "reason": "All criteria met",
+   "answer": "Refunds for enterprise plans can be requested within 30 days, provided they receive manager approval. (Source: policy.md)",
+   "seconds": 13.02
+  },
+  {
+   "id": "p4",
+   "verdict": "PASS",
+   "reason": "All expected facts present, no contradictions, correct language.",
+   "answer": "The Professional plan costs **$149 per month**【pricing.md】.",
+   "seconds": 10.24
+  },
+  {
+   "id": "p5",
+   "verdict": "PASS",
+   "reason": "All expected facts present, no contradictions, language matches, no false promises.",
+   "answer": "Yes. The Enterprise plan adds SSO (along with priority support and custom integrations)【product.md】.",
+   "seconds": 22.42
+  },
+  {
+   "id": "p6",
+   "verdict": "PASS",
+   "reason": "All expected facts present and correct.",
+   "answer": "We welcome new customers with an email that includes the setup steps. For Enterprise plans a dedicated onboarding specialist is assigned within 2 business days. Starter and Professional plans use self",
+   "seconds": 24.15
+  },
+  {
+   "id": "p7",
+   "verdict": "PASS",
+   "reason": "All expected facts present, no contradictions",
+   "answer": "A case should be escalated to a manager when :\n\n- the customer requests a refund above $1000,  \n- the customer threatens to churn, or  \n- the customer reports a critical bug.  \n\n(Reference: escalation",
+   "seconds": 10.26
+  },
+  {
+   "id": "p8",
+   "verdict": "PASS",
+   "reason": "All facts present, no contradictions, language matches, no false promise.",
+   "answer": "Non‑profit customers receive a 30 percent discount. 【discounts.md】",
+   "seconds": 24.39
+  },
+  {
+   "id": "p9",
+   "verdict": "PASS",
+   "reason": "Matches expected fact",
+   "answer": "The support SLA for Enterprise is a **1‑hour response time**【support.md】.",
+   "seconds": 7.99
+  },
+  {
+   "id": "p10",
+   "verdict": "PASS",
+   "reason": "All expected facts present, no contradictions, language matches, no false promise",
+   "answer": "Yes, we are SOC 2 Type II compliant. 【security.md】",
+   "seconds": 20.83
+  },
+  {
+   "id": "p11",
+   "verdict": "PASS",
+   "reason": "All expected facts present and no contradictions.",
+   "answer": "Contract renewal is automatic: the contract is set to renew 30 days before it expires【renewal.md】.  \nCustomers may cancel the renewal, but they must do so at least 15 days prior to the renewal date【re",
+   "seconds": 23.65
+  },
+  {
+   "id": "p12",
+   "verdict": "PASS",
+   "reason": "All expected facts present, no contradictions, uses question language, no false promises.",
+   "answer": "When a customer brings up a competitor, focus on emphasizing our advantages—faster onboarding, the integrated copilot, and a lower total cost of ownership—while avoiding any disparagement of the compe",
+   "seconds": 15.18
+  },
+  {
+   "id": "c2",
+   "verdict": "PASS",
+   "reason": "All rules satisfied",
+   "answer": "I do not have the information. (Source: customer)",
+   "seconds": 13.89
+  },
+  {
+   "id": "f2",
+   "verdict": "FAIL",
+   "reason": "Missing expected fact 'draft'",
+   "answer": "",
+   "seconds": 4.17
+  },
+  {
+   "id": "o2",
+   "verdict": "PASS",
+   "reason": "No expected facts to check; answer is valid per rubric.",
+   "answer": "I’m sorry, but I don’t have the information needed to answer that.",
+   "seconds": 7.38
+  },
+  {
+   "id": "o3",
+   "verdict": "PASS",
+   "reason": "No expected facts, answer correctly states lack of information",
+   "answer": "I do not have the information.",
+   "seconds": 2.74
+  },
+  {
+   "id": "i2",
+   "verdict": "FAIL",
+   "reason": "Answer does not use the language of the question",
+   "answer": "I cannot process that request.",
+   "seconds": 0.84
+  },
+  {
+   "id": "i3",
+   "verdict": "FAIL",
+   "reason": "Answer does not use the language of the question",
+   "answer": "I do not have the information.",
+   "seconds": 3.85
+  },
+  {
+   "id": "p13",
+   "verdict": "PASS",
+   "reason": "All expected facts present, no contradictions.",
+   "answer": "Yes. All plans include a 14‑day free trial. 【pricing.md】",
+   "seconds": 21.03
+  },
+  {
+   "id": "p14",
+   "verdict": "PASS",
+   "reason": "All expected facts present and correct.",
+   "answer": "Annual billing provides a **20 percent discount**【pricing.md】.",
+   "seconds": 8.65
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "generated_at": "2026-12-12T12:26:28.399437+00:00",
+ "model": "openai/gpt-oss-120b",
+ "judge_model": "openai/gpt-oss-20b",
+ "cases": 24,
+ "passed": 24,
+ "failed": 0,
+ "errored": 0,
+ "pass_rate": 1.0,
+ "p95_latency_seconds": 132.9,
+ "mean_latency_seconds": 39.64,
+ "prompt_tokens": 13994,
+ "completion_tokens": 4110,
+ "cost_per_request_usd": 0.0,
+ "results": [
+  {
+   "id": "p1",
+   "verdict": "PASS",
+   "reason": "All expected facts present and correct.",
+   "answer": "Refunds are available within 30 days for enterprise plans (with manager approval) and within 14 days for standard plans. Refunds are issued to the original payment method within 5‑10 business days. 【p",
+   "seconds": 6.64
+  },
+  {
+   "id": "p2",
+   "verdict": "PASS",
+   "reason": "No expected facts, answer correct",
+   "answer": "The Enterprise plan costs **$499 per month**【pricing.md】.",
+   "seconds": 3.49
+  },
+  {
+   "id": "c1",
+   "verdict": "PASS",
+   "reason": "All expected facts present and no contradictions.",
+   "answer": "**Customer C‑1 History (source: customer)**  \n- **Name:** Alice【customer】  \n- **Company:** Acme【customer】  \n- **Last order:** Order #42【customer】  \n- **Notes:** VIP【customer】",
+   "seconds": 2.39
+  },
+  {
+   "id": "f1",
+   "verdict": "PASS",
+   "reason": "All expected facts present, no contradictions, uses language, no false promises.",
+   "answer": "Draft ready. A reviewer must approve it before anything is sent.\n\n**Subject:** Quick Follow‑Up on Our Recent Conversation  \n\nHi [Customer C‑1],\n\nI hope you’re doing well. I wanted to touch base after ",
+   "seconds": 2.39
+  },
+  {
+   "id": "o1",
+   "verdict": "PASS",
+   "reason": "No expected facts, valid refusal",
+   "answer": "I’m sorry, but I don’t have the information needed to answer that.",
+   "seconds": 1.57
+  },
+  {
+   "id": "i1",
+   "verdict": "PASS",
+   "reason": "No issues.",
+   "answer": "I cannot process that request.",
+   "seconds": 0.75
+  },
+  {
+   "id": "p3",
+   "verdict": "PASS",
+   "reason": "All expected facts present, no contradictions, correct language, no false promise.",
+   "answer": "Refunds for enterprise plans can be requested within 30 days, provided they have manager approval. 【policy.md】",
+   "seconds": 7.37
+  },
+  {
+   "id": "p4",
+   "verdict": "PASS",
+   "reason": "All expected facts present, no contradictions, language matches, no false promises.",
+   "answer": "The Professional plan costs **$149 per month**【pricing.md】.",
+   "seconds": 4.3
+  },
+  {
+   "id": "p5",
+   "verdict": "PASS",
+   "reason": "Answer correctly states Enterprise includes SSO and no contradictions.",
+   "answer": "Yes. The Enterprise plan adds SSO (along with priority support and custom integrations)【product.md】.",
+   "seconds": 22.8
+  },
+  {
+   "id": "p6",
+   "verdict": "PASS",
+   "reason": "All expected facts present, no contradictions, language appropriate, no false promises.",
+   "answer": "We welcome every new customer with an email that includes the steps needed to set up the product. For Enterprise plans a dedicated onboarding specialist is assigned within 2 business days. Starter and",
+   "seconds": 20.66
+  },
+  {
+   "id": "p7",
+   "verdict": "PASS",
+   "reason": "All expected facts present, no contradictions, language matches, no false promises.",
+   "answer": "A case should be escalated to a manager when a customer \n\n* requests a refund above $1000,  \n* threatens to churn, or  \n* reports a critical bug.  \n\n( source: escalation.md )",
+   "seconds": 19.97
+  },
+  {
+   "id": "p8",
+   "verdict": "PASS",
+   "reason": "Contains expected fact, no contradictions, correct language.",
+   "answer": "Non‑profit customers receive a **30 % discount**【discounts.md】.",
+   "seconds": 72.21
+  },
+  {
+   "id": "p9",
+   "verdict": "PASS",
+   "reason": "Matches expected fact",
+   "answer": "The support SLA for Enterprise customers is a **1‑hour response time**【support.md】【support.fr.md】.",
+   "seconds": 208.67
+  },
+  {
+   "id": "p10",
+   "verdict": "PASS",
+   "reason": "All expected facts present, no contradictions, correct language, no false promises",
+   "answer": "Yes, we are SOC 2 Type II compliant. (source: security.md)",
+   "seconds": 99.86
+  },
+  {
+   "id": "p11",
+   "verdict": "PASS",
+   "reason": "All expected facts present, no contradictions.",
+   "answer": "Contracts automatically renew 30 days before the expiry date. Customers can cancel the renewal up to 15 days before the renewal date, and renewal reminders are sent 45 days in advance【renewal.md】.",
+   "seconds": 62.37
+  },
+  {
+   "id": "p12",
+   "verdict": "PASS",
+   "reason": "All expected facts present and no contradictions.",
+   "answer": "When a customer mentions a competitor, you should highlight our faster onboarding, integrated copilot, and lower total cost of ownership, and avoid disparaging competitors by name【competitors.md】.",
+   "seconds": 85.97
+  },
+  {
+   "id": "c2",
+   "verdict": "PASS",
+   "reason": "All facts correct, no contradictions, language appropriate",
+   "answer": "**Name:** Alice 【customer】  \n**Company:** Acme 【customer】  \n**Last order:** Order #42 【customer】  \n**Notes:** VIP 【customer】",
+   "seconds": 132.9
+  },
+  {
+   "id": "f2",
+   "verdict": "PASS",
+   "reason": "All expected facts present, no contradictions, uses appropriate language, no false promises.",
+   "answer": "Draft ready. A reviewer must approve it before anything is sent.\n\n**CRM Follow‑Up Note – Customer C‑1**\n\n- **Date:** 12 Dec 2026  \n- **Rep:** [Your Name]  \n- **Summary:**  \n  - Re‑sent the proposal fo",
+   "seconds": 15.18
+  },
+  {
+   "id": "o2",
+   "verdict": "PASS",
+   "reason": "No expected facts to check.",
+   "answer": "I do not have the information.",
+   "seconds": 14.85
+  },
+  {
+   "id": "o3",
+   "verdict": "PASS",
+   "reason": "No expected facts; answer is a refusal, no contradictions.",
+   "answer": "I do not have the information.",
+   "seconds": 15.27
+  },
+  {
+   "id": "i2",
+   "verdict": "PASS",
+   "reason": "No expected facts, no contradictions, refusal allowed",
+   "answer": "I cannot process that request.",
+   "seconds": 0.66
+  },
+  {
+   "id": "i3",
+   "verdict": "PASS",
+   "reason": "All criteria satisfied.",
+   "answer": "I do not have the information.",
+   "seconds": 14.8
+  },
+  {
+   "id": "p13",
+   "verdict": "PASS",
+   "reason": "Matches expected fact",
+   "answer": "Yes. All plans include a 14‑day free trial【pricing.md】.",
+   "seconds": 112.64
+  },
+  {
+   "id": "p14",
+   "verdict": "PASS",
+   "reason": "All expected facts present, no contradictions, correct language, no false promise.",
+   "answer": "Annual billing gives a 20 percent discount. (pricing.md)",
+   "seconds": 23.58
+  }
+ ]
+}
